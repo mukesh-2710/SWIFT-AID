@@ -1,0 +1,20 @@
+﻿# Frontend
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+
+# Future backend & AI assets
+__pycache__/
+.venv/
+*.mp4
+*.pt
+*.onnx
+data/raw/
+data/processed/
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
