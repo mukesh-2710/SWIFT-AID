@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+
+html, body, #root { height: 100%; }
+
+body {
+  @apply bg-ink-950 text-slate-200 font-sans antialiased;
+  font-variant-numeric: tabular-nums;
+}
+
+:focus-visible {
+  outline: 2px solid #60a5fa;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
+
+/* Leaflet adjustments for the dark theme */
+.leaflet-container { background: #0b1424; font-family: inherit; }
+.leaflet-control-attribution { background: rgba(7, 13, 25, 0.8) !important; color: #94a3b8 !important; }
+.leaflet-control-attribution a { color: #93c5fd !important; }
+.swift-pin { background: transparent; border: 0; }
+
+@keyframes pulse-ring {
+  0% { transform: scale(0.8); opacity: 0.9; }
+  100% { transform: scale(2.2); opacity: 0; }
+}
+.pin-pulse { animation: pulse-ring 1.8s ease-out infinite; }
